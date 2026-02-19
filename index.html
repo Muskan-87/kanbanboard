@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanban Board Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🚀 My Kanban Board</h1>
+
+<div class="task-input">
+    <input type="text" id="taskInput" placeholder="Enter task...">
+    <button onclick="addTask()">Add</button>
+</div>
+
+<div class="board">
+
+    <div class="column" id="todo" ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h2>📝 To Do <span id="todoCount">0</span></h2>
+    </div>
+
+    <div class="column" id="progress" ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h2>⚡ In Progress <span id="progressCount">0</span></h2>
+    </div>
+
+    <div class="column" id="done" ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h2>✅ Done <span id="doneCount">0</span></h2>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
